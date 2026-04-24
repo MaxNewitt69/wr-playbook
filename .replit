@@ -1,0 +1,9 @@
+run = "npm run install-all && npm run build && npm start"
+entrypoint = "server.js"
+
+[nix]
+channel = "stable-23_11"
+
+[env]
+NODE_ENV = "production"
+PORT = "3000"
